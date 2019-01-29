@@ -10,7 +10,7 @@ Auf diesen Wiki-Seiten werden das Projektteam, das methodische Vorgehen, die ent
  - Team
  - Vorgehen (Prep-Meeting, Prep: Komponenten-tests, Tag 1, Tag 2)
 
-[Konzeption: Beschreibung der Projektidee](https://github.com/MarinaFoerster/IoTNFCProject/wiki/Konzeption:-Beschreibung-der-Projektidee)
+[Konzeption: Beschreibung der Projektidee](https://github.com/MarinaFoerster/IoTNFCProject/wiki/2.-Konzeption:-Beschreibung-der-Projektidee)
  - Anwendungsidee: Prozessbeschreibung
  - Value Proposition
  - Ökonomisches Prinzip nach E.Fleisch
