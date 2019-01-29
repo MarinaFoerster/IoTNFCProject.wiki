@@ -16,7 +16,7 @@ Auf diesen Wiki-Seiten werden das Projektteam, das methodische Vorgehen, die ent
  - Ökonomisches Prinzip nach E.Fleisch
  - Darstellung des MVP für Umsetzung
 
-[Umsetzung des Prototypen](https://github.com/MarinaFoerster/IoTNFCProject/wiki/Umsetzung-des-Prototypen)
+[Umsetzung des Prototypen](https://github.com/MarinaFoerster/IoTNFCProject/wiki/3.-Umsetzung-des-Prototypen)
  - Implementierung des Prototypen
  - Evaluierung: Design Prinzipen (Unsichtbarkeit, Manueller Vorgang, Rückkopplung)
  - Evaluierung: Geschäftsmodell (Fleisch/Beseitigung von Medienbrüchen, Rebound Effekt, Value Driver: M2M und Integration mit Nutzer)
