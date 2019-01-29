@@ -20,4 +20,4 @@ Willkommen xyz ... [Projektkontext]
  - Evaluierung: Design Prinzipen (Unsichtbarkeit, Manueller Vorgang, Rückkopplung)
  - Evaluierung: Geschäftsmodell (Fleisch/Beseitigung von Medienbrüchen, Rebound Effekt, Value Driver: M2M und Integration mit Nutzer)
 
-
+[Explainer Video](https://github.com/MarinaFoerster/IoTNFCProject/wiki/Explainer-Video)
