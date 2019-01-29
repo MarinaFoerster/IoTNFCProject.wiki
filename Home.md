@@ -1,4 +1,4 @@
-# [PROJEKTNAME]
+# NFComfort
 Willkommen auf der Wiki-Seite des IoT-Hackathon-Projektes "NFComfort - NFC-unetrstütztes Präsentieren". Das Projekt wurde im Rahmen der Vorlesung IoT im Masterstudium der Wirtschaftsinformatik an der Hochschule Reutlingen erstellt. Das Projekt wurde primär im Rahmen eines Hackathon in den Räumlichkeiten des HHZ in Böblingen in einem Living-Lab-Ansatz umgesetzt.
 Auf diesen Wiki-Seiten werden das Projektteam, das methodische Vorgehen, die entwickelten Konzepte sowie die Imlementierung beschrieben.
 
