@@ -21,4 +21,4 @@ Auf diesen Wiki-Seiten werden das Projektteam, das methodische Vorgehen, die ent
  - Evaluierung: Design Prinzipen (Unsichtbarkeit, Manueller Vorgang, Rückkopplung)
  - Evaluierung: Geschäftsmodell (Fleisch/Beseitigung von Medienbrüchen, Rebound Effekt, Value Driver: M2M und Integration mit Nutzer)
 
-[4. Präsentation und Video](https://github.com/MarinaFoerster/IoTNFCProject/wiki/Explainer-Video)
+[4. Präsentation und Video](https://github.com/MarinaFoerster/IoTNFCProject/wiki/4.-Pr%C3%A4sentation-und-Video)
